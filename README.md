@@ -8,6 +8,7 @@
 <br />
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ashokmendonsa.web.app-5eead4?style=flat-square&logo=firebase&logoColor=0f172a)](https://ashokmendonsa.web.app)
+[![Cyber Portfolio](https://img.shields.io/badge/Cyber%20Deck-ashok--cyber.web.app-ff2a85?style=flat-square&logo=firebase&logoColor=white)](https://ashok-cyber.web.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashok-mendonsa-468476233)
 [![Email](https://img.shields.io/badge/Email-ashokmendonsa2468%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ashokmendonsa2468@gmail.com)
 [![NPTEL GenAI](https://img.shields.io/badge/NPTEL%20GenAI%20CV-91%25%20Elite%20%C2%B7%20IIT%20Guwahati-0d9488?style=flat-square)](#certifications)
