@@ -9,7 +9,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ashokmendonsa.web.app-5eead4?style=flat-square&logo=firebase&logoColor=0f172a)](https://ashokmendonsa.web.app)
 [![Location](https://img.shields.io/badge/Udupi%2C%20India-0f172a?style=flat-square&logo=googlemaps&logoColor=5eead4)](#)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashok-m-468476233/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashokmendonsa/)
 [![Email](https://img.shields.io/badge/Email-ashokmendonsa2468%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ashokmendonsa2468@gmail.com)
 [![NPTEL GenAI](https://img.shields.io/badge/NPTEL%20GenAI%20CV-91%25%20Elite%20%C2%B7%20IIT%20Guwahati-0d9488?style=flat-square)](#certifications)
 [![NPTEL Cloud](https://img.shields.io/badge/NPTEL%20Cloud-Elite%20%C2%B7%20IIT%20Kharagpur-2563eb?style=flat-square)](#certifications)
