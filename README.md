@@ -1,51 +1,25 @@
 <div align="center">
 
-<!-- Animated Typing Header -->
-<a href="https://github.com/AshokMendonsa">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=1000&color=5EEAD4&center=true&vCenter=true&width=680&lines=Hey%2C+I'm+Ashok+Mendonsa;MCA+'27+%C2%B7+Full-Stack+%26+Android+Developer;Java+%C2%B7+Kotlin+%C2%B7+Python+%C2%B7+Cloud+%26+Vision+AI" alt="Typing SVG" />
-</a>
+# Ashok Mendonsa
 
-<br />
+**MCA '27 · Full-Stack & Android Developer**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ashokmendonsa.web.app-5eead4?style=flat-square&logo=firebase&logoColor=0f172a)](https://ashokmendonsa.web.app)
-[![Cyber Portfolio](https://img.shields.io/badge/Cyber%20Deck-ashok--cyber.web.app-ff2a85?style=flat-square&logo=firebase&logoColor=white)](https://ashok-cyber.web.app)
+[![Cyber Deck](https://img.shields.io/badge/Cyber%20Deck-ashok--cyber.web.app-ff2a85?style=flat-square&logo=firebase&logoColor=white)](https://ashok-cyber.web.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashok-mendonsa-468476233)
 [![Email](https://img.shields.io/badge/Email-ashokmendonsa2468%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ashokmendonsa2468@gmail.com)
-[![NPTEL GenAI](https://img.shields.io/badge/NPTEL%20GenAI%20CV-91%25%20Elite%20%C2%B7%20IIT%20Guwahati-0d9488?style=flat-square)](#certifications)
-[![NPTEL Cloud](https://img.shields.io/badge/NPTEL%20Cloud-Elite%20%C2%B7%20IIT%20Kharagpur-2563eb?style=flat-square)](#certifications)
 
 </div>
 
 ---
 
-<table>
-<tr>
-<td width="58%" valign="top">
+### About
 
-### A quick intro
-
-<p><img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%235eead4" width="16" height="16" align="absmiddle" alt="" /> &nbsp;Pursuing my <strong>MCA (2025–2027)</strong> at <strong>Poornaprajna Institute of Management (PIM)</strong> after completing my BCA.</p>
-
-<p><img src="https://api.iconify.design/lucide/smartphone.svg?color=%235eead4" width="16" height="16" align="absmiddle" alt="" /> &nbsp;Led the Android build for <a href="https://github.com/AshokMendonsa/Freshcart_main_app_autoupdate"><strong>FreshCart</strong></a> and its companion <a href="https://github.com/AshokMendonsa/FreshCart_admin_support_app_autoupdate"><strong>Admin Support App</strong></a>.</p>
-
-<p><img src="https://api.iconify.design/lucide/wrench.svg?color=%235eead4" width="16" height="16" align="absmiddle" alt="" /> &nbsp;Working across <strong>Android (Java/Kotlin)</strong>, <strong>full-stack backends (PHP, Django, Node.js, Spring Boot)</strong>, and <strong>3NF SQL / NoSQL</strong> databases.</p>
-
-<p><img src="https://api.iconify.design/lucide/award.svg?color=%235eead4" width="16" height="16" align="absmiddle" alt="" /> &nbsp;Earned <strong>NPTEL Elite</strong> credentials in <strong>Generative AI for Computer Vision (91%, IIT Guwahati)</strong> and <strong>Cloud Computing (IIT Kharagpur)</strong>.</p>
-
-<p><img src="https://api.iconify.design/lucide/globe.svg?color=%235eead4" width="16" height="16" align="absmiddle" alt="" /> &nbsp;Speak <strong>5 languages</strong> <em>(English, Kannada, Konkani, Tulu, JLPT N5 Japanese)</em>; into photography, video editing, and 3D/UI design.</p>
-
-</td>
-<td width="42%" valign="top">
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AshokMendonsa&show_icons=true&bg_color=0f172a&title_color=5eead4&icon_color=5eead4&text_color=94a3b8&border_color=1e293b&hide_border=false" width="100%" alt="Ashok Mendonsa GitHub Stats" />
-  <br /><br />
-  <img src="https://streak-stats.demolab.com?user=AshokMendonsa&background=0f172a&border=1e293b&ring=5eead4&fire=5eead4&currStreakLabel=e2e8f0&sideLabels=94a3b8&currStreakNum=e2e8f0&sideNums=e2e8f0&dates=64748b" width="100%" alt="Ashok Mendonsa GitHub Streak" />
-</div>
-
-</td>
-</tr>
-</table>
+- **Education:** Pursuing **MCA (2025–2027)** at **Poornaprajna Institute of Management (PIM)** after completing my BCA.
+- **Mobile:** Led the Android build for **[FreshCart](https://github.com/AshokMendonsa/Freshcart_main_app_autoupdate)** and its companion **[Admin Support App](https://github.com/AshokMendonsa/FreshCart_admin_support_app_autoupdate)**.
+- **Full-Stack:** Working across **Android (Java/Kotlin)**, **backends (PHP, Django, Node.js, Spring Boot)**, and **3NF SQL / NoSQL** databases.
+- **Certifications:** **NPTEL Elite** in **Generative AI for Computer Vision (91%, IIT Guwahati)** and **Cloud Computing (IIT Kharagpur)**.
+- **Languages:** Speak **5 languages** *(English, Kannada, Konkani, Tulu, JLPT N5 Japanese)*; into photography, video editing, and 3D/UI design.
 
 ---
 
@@ -53,14 +27,11 @@
 
 <div align="center">
 
-**Languages**  
-[![Languages](https://skillicons.dev/icons?i=java,kotlin,py,cpp,js,php,mysql&theme=dark)](https://skillicons.dev)
+[![Languages](https://skillicons.dev/icons?i=java,kotlin,py,cpp,js,php,mysql)](https://skillicons.dev)
 
-**Mobile, Web & ML**  
-[![Web and Mobile](https://skillicons.dev/icons?i=androidstudio,django,spring,nodejs,express,html,css,sklearn&theme=dark)](https://skillicons.dev)
+[![Web and Mobile](https://skillicons.dev/icons?i=androidstudio,django,spring,nodejs,express,html,css,sklearn)](https://skillicons.dev)
 
-**Databases, Cloud & Tooling**  
-[![Data and Cloud](https://skillicons.dev/icons?i=postgres,mongodb,sqlite,firebase,docker,git,github,linux,vscode&theme=dark)](https://skillicons.dev)
+[![Databases and Cloud](https://skillicons.dev/icons?i=postgres,mongodb,sqlite,firebase,docker,git,github,linux,vscode)](https://skillicons.dev)
 
 </div>
 
@@ -92,10 +63,12 @@
 
 ---
 
+### GitHub Stats
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d9488,50:1e3a8a,100:0f172a&height=90&section=footer" width="100%" alt="Footer wave" />
+<img src="https://github-readme-stats.vercel.app/api?username=AshokMendonsa&show_icons=true&bg_color=00000000&title_color=0d9488&icon_color=0d9488&text_color=64748b&border_color=334155" alt="Ashok Mendonsa GitHub Stats" />
 
-**Star a repository if you found it useful, or connect on [LinkedIn](https://www.linkedin.com/in/ashok-mendonsa-468476233).**
+<img src="https://streak-stats.demolab.com?user=AshokMendonsa&background=00000000&border=334155&ring=0d9488&fire=0d9488&currStreakLabel=0d9488&sideLabels=64748b&currStreakNum=64748b&sideNums=64748b&dates=64748b" alt="Ashok Mendonsa GitHub Streak" />
 
 </div>
