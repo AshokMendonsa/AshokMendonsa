@@ -4,7 +4,8 @@
 
 **Android &amp; Full-Stack Developer · MCA '27**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-ashok--cyber.web.app-0F172A?style=for-the-badge&logo=firebase&logoColor=FFCA28)](https://ashok-cyber.web.app)
+[![Editorial Portfolio](https://img.shields.io/badge/Editorial%20Portfolio-ashokmendonsa.web.app-0F172A?style=for-the-badge&logo=firebase&logoColor=FFCA28)](https://ashokmendonsa.web.app)
+[![Cyber Deck Portfolio](https://img.shields.io/badge/Cyber%20Deck%20Portfolio-ashok--cyber.web.app-111827?style=for-the-badge&logo=firebase&logoColor=00F5D4)](https://ashok-cyber.web.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ashokmendonsa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashokmendonsa)
 [![FreshCart](https://img.shields.io/badge/Featured-FreshCart%20Suite-16A34A?style=for-the-badge&logo=android&logoColor=white)](https://github.com/AshokMendonsa/freshcart-android-suite)
 
@@ -39,7 +40,8 @@
 | Project | Stack | Overview |
 | :--- | :--- | :--- |
 | **[FreshCart Android Suite](https://github.com/AshokMendonsa/freshcart-android-suite)** | `Java` `Kotlin` `Firebase` `Stripe` `Node.js` `Python` | Two-app grocery delivery platform (Customer/Vendor/Driver client + Admin Operations Console) with transactional Firestore stock control, RTDB presence, live map tracking, and CI APK builds. |
-| **[Engineering Portfolio](https://github.com/AshokMendonsa/portfolio)** | `HTML5` `CSS3` `JavaScript` `Firebase Hosting` | Static personal portfolio with strict CSP headers, dark/light themes, and automated resume PDF generation. |
+| **[Editorial Portfolio](https://ashokmendonsa.web.app)** ([Repo](https://github.com/AshokMendonsa/portfolio)) | `HTML5` `CSS3` `JavaScript` `Firebase Hosting` | Primary sticky-sidebar portfolio with Dark / Paper-Light themes, domain filters, strict CSP headers, and resume PDF generation. |
+| **[Cyber Deck Portfolio](https://ashok-cyber.web.app)** | `HTML5 Canvas` `CSS3` `JavaScript` `Firebase Hosting` | Separate cyberpunk-themed portfolio featuring an animated PCB circuit canvas, HUD pointer reticle, and `CYAN` / `OVERCLOCK` themes. |
 | **Bespoke Furniture Storefront** | `PHP PDO` `MySQL (3NF)` `Python` `JavaScript` | Custom e-commerce platform using parameterized queries, normalized relational tables, and Python CSV catalog ingestion scripts. |
 | **Freelancer Hiring Portal** | `Python` `Django` `MongoDB` | Three-person BCA capstone connecting clients and freelancers with role-separated dashboards and proposal tracking. |
 | **EduPulse AI** | `Python` `Scikit-Learn` `Pandas` `NumPy` | Academic risk-detection pipeline trained across 5,000+ records with K-Fold cross-validation. |
