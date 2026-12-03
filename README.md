@@ -67,8 +67,8 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=AshokMendonsa&show_icons=true&bg_color=00000000&title_color=0d9488&icon_color=0d9488&text_color=64748b&border_color=334155" alt="GitHub Stats" />
+<img src="./assets/github-stats.svg" alt="Ashok Mendonsa GitHub Stats" />
 
-<img src="https://streak-stats.demolab.com?user=AshokMendonsa&background=00000000&border=334155&ring=0d9488&fire=0d9488&currStreakLabel=0d9488&sideLabels=64748b&currStreakNum=64748b&sideNums=64748b&dates=64748b" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=AshokMendonsa&background=0f172a&border=334155&ring=2dd4bf&fire=2dd4bf&currStreakLabel=2dd4bf&sideLabels=94a3b8&currStreakNum=f8fafc&sideNums=f8fafc&dates=94a3b8" alt="GitHub Streak" />
 
 </div>
