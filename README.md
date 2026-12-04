@@ -40,6 +40,7 @@
 | Project | Stack | Overview |
 | :--- | :--- | :--- |
 | **[FreshCart Android Suite](https://github.com/AshokMendonsa/freshcart-android-suite)** | `Java` `Kotlin` `Firebase` `Stripe` `Node.js` `Python` | Two-app grocery delivery platform (Customer/Vendor/Driver client + Admin Operations Console) with transactional Firestore stock control, RTDB presence, live map tracking, and CI APK builds. |
+| **[KOVA Studio](https://kova-studio-opal.vercel.app)** ([Repo](https://github.com/AshokMendonsa/kova-studio)) | `React` `Vite` `Tailwind CSS` `Stripe` `Razorpay` `Supabase` | Minimalist architectural e-commerce platform with embedded Stripe Payment Element (Cards & UPI), GST invoicing, Staff RBAC, and live Stripe Admin Ledger. |
 | **[Editorial Portfolio](https://ashokmendonsa.web.app)** ([Repo](https://github.com/AshokMendonsa/portfolio)) | `HTML5` `CSS3` `JavaScript` `Firebase Hosting` | Primary sticky-sidebar portfolio with Dark / Paper-Light themes, domain filters, strict CSP headers, and resume PDF generation. |
 | **[Cyber Deck Portfolio](https://ashok-cyber.web.app)** | `HTML5 Canvas` `CSS3` `JavaScript` `Firebase Hosting` | Separate cyberpunk-themed portfolio featuring an animated PCB circuit canvas, HUD pointer reticle, and `CYAN` / `OVERCLOCK` themes. |
 | **Bespoke Furniture Storefront** | `PHP PDO` `MySQL (3NF)` `Python` `JavaScript` | Custom e-commerce platform using parameterized queries, normalized relational tables, and Python CSV catalog ingestion scripts. |
