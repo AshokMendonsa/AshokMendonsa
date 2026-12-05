@@ -71,6 +71,6 @@
 
 <img src="./assets/github-stats.svg" alt="Ashok Mendonsa GitHub Stats" width="440" />
 
-<img src="https://streak-stats.demolab.com?user=AshokMendonsa&background=0f172a&border=334155&ring=2dd4bf&fire=2dd4bf&currStreakLabel=2dd4bf&sideLabels=94a3b8&currStreakNum=f8fafc&sideNums=f8fafc&dates=94a3b8" alt="GitHub Streak" width="440" loading="lazy" />
+<img src="./assets/github-streak.svg" alt="Ashok Mendonsa GitHub Streak" width="440" />
 
 </div>
