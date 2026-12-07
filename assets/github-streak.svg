@@ -5,7 +5,7 @@
   <line x1="293.5" y1="24" x2="293.5" y2="151" stroke="#334155" stroke-width="1"/>
 
   <!-- Total Contributions -->
-  <text x="73" y="74" text-anchor="middle" fill="#f8fafc" font-size="24" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">116</text>
+  <text x="73" y="74" text-anchor="middle" fill="#f8fafc" font-size="24" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">120</text>
   <text x="73" y="102" text-anchor="middle" fill="#94a3b8" font-size="12" font-weight="600" font-family="Segoe UI, Ubuntu, sans-serif">Total Contributions</text>
   <text x="73" y="122" text-anchor="middle" fill="#64748b" font-size="10.5" font-family="Segoe UI, Ubuntu, sans-serif">Jun 16, 2026 - Present</text>
 
@@ -13,9 +13,9 @@
   <circle cx="220" cy="64" r="32" stroke="#2dd4bf" stroke-width="4" fill="none"/>
   <circle cx="220" cy="31" r="10" fill="#0f172a"/>
   <path d="M220 22 C222 25.5 224.8 27.5 224.8 31.2 C224.8 34.1 222.7 36.2 220 36.2 C217.3 36.2 215.2 34.1 215.2 31.2 C215.2 29.4 216 28 217.2 26.8 C217.2 28.4 218.2 29.3 219 29.3 C218.6 26.8 219.4 24.4 220 22 Z" fill="#2dd4bf"/>
-  <text x="220" y="72" text-anchor="middle" fill="#f8fafc" font-size="24" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">4</text>
+  <text x="220" y="72" text-anchor="middle" fill="#f8fafc" font-size="24" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">1</text>
   <text x="220" y="120" text-anchor="middle" fill="#2dd4bf" font-size="12.5" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">Current Streak</text>
-  <text x="220" y="140" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="Segoe UI, Ubuntu, sans-serif">Dec 2 - Dec 5</text>
+  <text x="220" y="140" text-anchor="middle" fill="#94a3b8" font-size="10.5" font-family="Segoe UI, Ubuntu, sans-serif">Dec 7 - Dec 7</text>
 
   <!-- Longest Streak -->
   <text x="367" y="74" text-anchor="middle" fill="#f8fafc" font-size="24" font-weight="700" font-family="Segoe UI, Ubuntu, sans-serif">4</text>
